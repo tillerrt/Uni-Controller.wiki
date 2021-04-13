@@ -6,4 +6,4 @@
 
 [Improved Use-Case Diagram](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Improved%20Use-Case%20Diagram.png)
 
-[Registration Sequence Diagram](https://github.com/tillerrt/Uni-Controller/wiki/Registration-Sequence-Diagram)
+[Registration Sequence Diagram](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Trollinger-Tyler-Exercise-1.png)
