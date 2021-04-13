@@ -9,3 +9,5 @@
 [Registration Sequence Diagram](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Trollinger-Tyler-Exercise-3.png)
 
 [Login Sequence Diagram](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Trollinger-Tyler-Exercise-4.png)
+
+[Pair Smart Device Sequence Diagram](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Tyler-Trollinger-Exercise-5-Bonus.png)
