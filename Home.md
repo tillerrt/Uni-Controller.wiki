@@ -6,12 +6,6 @@
 
 [Improved Use-Case Diagram](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Improved%20Use-Case%20Diagram.png)
 
-[Registration Sequence Diagram](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Trollinger-Tyler-Exercise-3.png)
-
-[Login Sequence Diagram](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Trollinger-Tyler-Exercise-4.png)
-
-[Pair Smart Device Sequence Diagram](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Tyler-Trollinger-Exercise-5-Bonus.png)
-
 [Sequence Diagram: Garage Door](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Pair-Garage-Sequence-Diagram.png)
 
 [Sequence Diagram: Television](https://raw.githubusercontent.com/tillerrt/Uni-Controller/main/pics/Pair-Television-Sequence-Diagram.png)
